@@ -1,0 +1,59 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "admin@example.com",
+      "password": "123456",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "email": "user@example.com",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": 3,
+      "name": "letsatsi",
+      "email": "letsatsijack.matlala@gmail.com",
+      "password": "Lucky@98!",
+      "role": "user"
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "name": "Alice Johnson",
+      "email": "alice@example.com",
+      "phone": "123-456-7890",
+      "company": "Tech Corp"
+    },
+    {
+      "id": 2,
+      "name": "Bob Smith",
+      "email": "bob@example.com",
+      "phone": "987-654-3210",
+      "company": "Biz Group"
+    }
+  ],
+  "leads": [
+    {
+      "title": "software",
+      "description": "Testing",
+      "status": "New",
+      "value": "3",
+      "customerId": 1,
+      "createdAt": "2025-09-28T03:00:36.847Z",
+      "id": 1
+    },
+    {
+      "title": "Warehouse",
+      "description": "delivery",
+      "status": "New",
+      "value": "10",
+      "customerId": 1,
+      "createdAt": "2025-09-28T03:01:15.396Z",
+      "id": 2
+    }
+  ]
+}
